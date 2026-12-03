@@ -325,3 +325,17 @@
 [data-theme="dark"] .vila-agenda h3 { color: inherit; }
 [data-theme="dark"] .vila-agenda a { color: #ffd27a; }
 [data-theme="dark"] .vila-local { background: #0f2616; border: 1.6px solid rgba(191, 138, 36, .55); }
+
+/* Aviso: fones de ouvido */
+.audio-card .audio-fones {
+    display: flex; align-items: center; gap: .85rem;
+    background: #ffe8b8; color: #183b22;
+    border: 2px solid var(--gold, #bf8a24);
+    border-radius: 14px;
+    padding: .8rem 1.1rem;
+    margin: 0 0 1rem;
+    font-size: 1.05rem; line-height: 1.4;
+}
+.audio-card .audio-fones strong { color: #8d1a1e; font-weight: 800; text-transform: uppercase; letter-spacing: .02em; }
+.audio-fones-icon { flex: 0 0 40px; width: 40px; height: 40px; border-radius: 50%; background: #8d1a1e; display: grid; place-items: center; }
+.audio-fones-icon svg { width: 22px; height: 22px; color: #ffe8b8; }
