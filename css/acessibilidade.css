@@ -251,3 +251,20 @@
 
 .acess-ajuda-botoes { display: flex; flex-wrap: wrap; gap: .7rem; }
 @media (max-width: 560px) { .acess-ajuda-botoes .btn { width: 100%; justify-content: center; text-align: center; } }
+
+/* Horário dos recursos */
+.evento-body .recurso-horario {
+    display: inline-flex; align-items: center; gap: .45rem;
+    margin: .85rem 0 0;
+    padding: .35rem .8rem;
+    border-radius: 99px;
+    background: rgba(141, 26, 30, .09);
+    color: var(--red, #8d1a1e);
+    font-size: .8rem; font-weight: 700; line-height: 1.35;
+}
+.recurso-horario svg { flex: 0 0 16px; width: 16px; height: 16px; }
+.recurso-card { display: flex; flex-direction: column; }
+.recurso-card .recurso-horario { align-self: flex-start; }
+.acess-lead a { color: var(--red, #8d1a1e); font-weight: 700; }
+[data-theme="dark"] .evento-body .recurso-horario { background: rgba(255, 232, 184, .1); color: #ffd27a; }
+[data-theme="dark"] .acess-lead a { color: #ffd27a; }
