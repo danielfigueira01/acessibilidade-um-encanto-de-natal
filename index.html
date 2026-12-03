@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+        (function () {
+            try {
+                if (localStorage.getItem("natal-theme") === "dark") {
+                    document.documentElement.dataset.theme = "dark";
+                }
+            } catch (error) {}
+        }());
+    </script>
+    <title>Acessibilidade · Um Encanto de Natal</title>
+    <link rel="icon" type="image/x-icon" href="https://umencantodenatal.pmnf.rj.gov.br/static/core/img/favicon-bolinha-vermelha-2026.ico?v=20261021-5">
+    <meta name="description" content="Recursos de acessibilidade do Um Encanto de Natal 2026 em Nova Friburgo: audiodescrição do Desfile Natalino para ouvir e baixar, Espaço PCD, Casa Sensorial e Libras.">
+
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:site_name" content="Um Encanto de Natal">
+    <meta property="og:title" content="Acessibilidade · Um Encanto de Natal">
+    <meta property="og:description" content="Audiodescrição do Desfile Natalino, Espaço PCD, Casa Sensorial e Libras. Natal para todos em Nova Friburgo.">
+    <meta property="og:url" content="https://umencantodenatal.pmnf.rj.gov.br/acessibilidade/">
+    <meta property="og:image" content="https://umencantodenatal.pmnf.rj.gov.br/static/core/img/compartilhamento-natal-2026-com-logo.png">
+    <meta name="twitter:card" content="summary">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- CSS do site (na versão publicada, use os caminhos /static/core/css/...) -->
+    <link rel="stylesheet" href="https://umencantodenatal.pmnf.rj.gov.br/static/core/css/identity.css?v=20261019-1">
+    <link rel="stylesheet" href="https://umencantodenatal.pmnf.rj.gov.br/static/core/css/style.css?v=20261019-20">
+    <link rel="stylesheet" href="https://umencantodenatal.pmnf.rj.gov.br/static/core/css/home.css?v=20261019-3">
+    <link rel="stylesheet" href="https://umencantodenatal.pmnf.rj.gov.br/static/core/css/christmas.css?v=20261019-1">
+    <link rel="stylesheet" href="https://umencantodenatal.pmnf.rj.gov.br/static/core/css/evento-texto.css?v=20261019-1">
+    <!-- CSS novo desta página -->
+    <link rel="stylesheet" href="css/acessibilidade.css?v=3">
+</head>
+<body>
+<a href="#conteudo" class="skip-link">Pular para o conteúdo</a>
+
+<header class="site-header home-header">
+    <div class="container header-inner">
+        <a href="https://umencantodenatal.pmnf.rj.gov.br/" class="brand" aria-label="Página inicial">
+            <img src="https://umencantodenatal.pmnf.rj.gov.br/static/core/img/logo-natal-2026.png" alt="Um Encanto de Natal" class="event-logo brand-logo" width="1509" height="1032" decoding="async">
+        </a>
+
+        <nav class="main-nav" aria-label="Menu principal">
+            <a href="https://umencantodenatal.pmnf.rj.gov.br/o-evento/" class="nav-link">O evento</a>
+            <a href="https://umencantodenatal.pmnf.rj.gov.br/programacao/" class="nav-link">Programação</a>
+            <a href="https://umencantodenatal.pmnf.rj.gov.br/atracoes/" class="nav-link">Atrações</a>
+            <a href="https://umencantodenatal.pmnf.rj.gov.br/galeria/" class="nav-link">Galeria</a>
+            <a href="https://umencantodenatal.pmnf.rj.gov.br/patrocinadores/" class="nav-link">Patrocinadores</a>
+            <a href="https://umencantodenatal.pmnf.rj.gov.br/acessibilidade/" class="nav-link active" aria-current="page">Acessibilidade</a>
+        </nav>
+
+        <div class="header-actions">
+            <button class="theme-toggle" type="button" aria-label="Ativar modo escuro" aria-pressed="false" title="Ativar modo escuro">
+                <span class="theme-toggle-icon" aria-hidden="true">☾</span>
+            </button>
+            <a href="https://www.instagram.com/turismonovafriburgo/" class="social-link" aria-label="Instagram" target="_blank" rel="noopener">
+                <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"></rect><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"></circle><circle cx="17.5" cy="6.5" r="1" fill="currentColor"></circle></svg>
+            </a>
+        </div>
+
+        <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</header>
+
+<!-- ===================== INÍCIO DO CONTEÚDO DA PÁGINA ===================== -->
+<main id="conteudo">
+    <section class="evento-hero evento-info-hero">
+        <div class="evento-hero-wash"></div>
+        <div class="container evento-hero-inner">
+            <p class="hero-kicker">✦ Natal para todos</p>
+            <h1 class="evento-title">Acessibilidade</h1>
+            <p class="evento-local">Recursos de inclusão para você viver Um Encanto de Natal com conforto e autonomia.</p>
+        </div>
+    </section>
+    <div class="christmas-trim" aria-hidden="true">
+        <div class="christmas-lights">
+            <svg class="christmas-wire" viewBox="0 0 1200 48" preserveAspectRatio="none" focusable="false"><path d="M0 8Q150 52 300 8Q450 52 600 8Q750 52 900 8Q1050 52 1200 8"></path></svg>
+            <span class="christmas-bulb"></span><span class="christmas-bulb"></span><span class="christmas-bulb"></span><span class="christmas-bulb"></span><span class="christmas-bulb"></span><span class="christmas-bulb"></span><span class="christmas-bulb"></span><span class="christmas-bulb"></span><span class="christmas-bulb"></span><span class="christmas-bulb"></span><span class="christmas-bulb"></span><span class="christmas-bulb"></span><span class="christmas-bulb"></span><span class="christmas-bulb"></span><span class="christmas-bulb"></span><span class="christmas-bulb"></span><span class="christmas-bulb"></span><span class="christmas-bulb"></span><span class="christmas-bulb"></span><span class="christmas-bulb"></span><span class="christmas-bulb"></span><span class="christmas-bulb"></span><span class="christmas-bulb"></span><span class="christmas-bulb"></span>
+        </div>
+    </div>
+
+    <section class="evento-content">
+        <div class="container">
+            <div class="voltar-wrap">
+                <a href="https://umencantodenatal.pmnf.rj.gov.br/" class="btn btn-primary">← Voltar à página inicial</a>
+            </div>
+
+            <div class="evento-shell">
+                <div class="evento-body acess-body">
+
+                    <p class="acess-intro">O <strong>Um Encanto de Natal 2026</strong> é para todo mundo. Preparamos recursos para que pessoas com deficiência, pessoas neurodivergentes e suas famílias aproveitem a magia do Natal em Nova Friburgo com mais conforto, segurança e autonomia.</p>
+
+                    <!-- ============ AUDIODESCRIÇÃO ============ -->
+                    <section class="acess-section" aria-labelledby="titulo-audio">
+                        <span class="acess-kicker">Ouça no seu celular</span>
+                        <h2 id="titulo-audio">Audiodescrição do Desfile Natalino</h2>
+                        <p class="acess-lead">Uma narração que descreve os carros cenográficos, os figurinos, as coreografias e os personagens do desfile na Avenida Alberto Braune, feita para pessoas cegas ou com baixa visão.</p>
+
+                        <ul class="acess-dicas" aria-label="Dicas para ouvir">
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>
+                                <span>Use <strong>fones de ouvido</strong> para ouvir a narração mesmo com a música do desfile.</span>
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M7 10l5 5 5-5"/><path d="M12 15V3"/></svg>
+                                <span><strong>Baixe o áudio antes</strong>, em casa ou no hotel. Com a avenida cheia, o sinal do celular costuma cair.</span>
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M10 8l6 4-6 4z"/></svg>
+                                <span>Abra esta página antes do desfile e <strong>aperte o play quando ele começar</strong>.</span>
+                            </li>
+                        </ul>
+
+                        <article class="audio-card" aria-labelledby="audio-titulo">
+                            <div class="audio-card-head">
+                                <div class="audio-card-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+                                </div>
+                                <div>
+                                    <h3 id="audio-titulo">Audiodescrição · Desfile Um Encanto de Natal 2026</h3>
+                                    <ul class="audio-meta" aria-label="Informações do arquivo">
+                                        <li>Duração: 1 h 9 min</li>
+                                        <li>Formato MP3</li>
+                                        <li>29 MB</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <p>O áudio acompanha o desfile do início ao fim, em uma narração contínua.</p>
+
+                            <audio class="audio-player" controls preload="none" aria-label="Player da audiodescrição do Desfile Um Encanto de Natal 2026">
+                                <source src="audio/audiodescricao-desfile-um-encanto-de-natal-2026.mp3" type="audio/mpeg">
+                                Seu navegador não toca áudio aqui.
+                                <a href="audio/audiodescricao-desfile-um-encanto-de-natal-2026.mp3" download>Baixe o arquivo MP3</a>.
+                            </audio>
+
+                            <div class="audio-acoes">
+                                <a class="btn-download" href="audio/audiodescricao-desfile-um-encanto-de-natal-2026.mp3" download="Audiodescricao Desfile Um Encanto de Natal 2026.mp3" aria-label="Baixar audiodescrição do desfile, arquivo MP3 de 29 megabytes">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M7 10l5 5 5-5"/><path d="M12 15V3"/></svg>
+                                    Baixar áudio
+                                </a>
+                                <span class="audio-tamanho">MP3 · 29 MB · funciona sem internet depois de baixado</span>
+                            </div>
+                        </article>
+                    </section>
+
+                    <!-- ============ RECURSOS ============ -->
+                    <section class="acess-section" aria-labelledby="titulo-recursos">
+                        <span class="acess-kicker">No evento</span>
+                        <h2 id="titulo-recursos">Recursos de acessibilidade e inclusão</h2>
+                        <p class="acess-lead">Tudo o que preparamos para receber bem cada visitante no Centro de Nova Friburgo.</p>
+
+                        <ul class="recursos-grid">
+                            <li class="recurso-card">
+                                <div class="recurso-card-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="4" r="2"/><path d="M11 7v6h5l3 6"/><path d="M11 10h5"/><path d="M8 11.5A5.5 5.5 0 1 0 15.5 18"/></svg>
+                                </div>
+                                <h3>Espaço PCD</h3>
+                                <p>Área reservada para pessoas com deficiência acompanharem as atrações com mais conforto e boa visão do desfile.</p>
+                            </li>
+                            <li class="recurso-card">
+                                <div class="recurso-card-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M12 17.5s-3-1.8-3-3.8a1.6 1.6 0 0 1 3-.8 1.6 1.6 0 0 1 3 .8c0 2-3 3.8-3 3.8z"/></svg>
+                                </div>
+                                <h3>Casa Sensorial</h3>
+                                <p>Espaço de baixa estimulação para acolher pessoas no espectro autista e famílias neurodivergentes durante as festividades.</p>
+                            </li>
+                            <li class="recurso-card">
+                                <div class="recurso-card-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 11V6.5a1.5 1.5 0 0 1 3 0V11"/><path d="M10 10V4.5a1.5 1.5 0 0 1 3 0V10"/><path d="M13 10V5.5a1.5 1.5 0 0 1 3 0V12"/><path d="M16 9.5a1.5 1.5 0 0 1 3 0V15a6 6 0 0 1-6 6h-1.5a6 6 0 0 1-4.7-2.3L4.2 15.4a1.6 1.6 0 0 1 2.5-2L8 15"/></svg>
+                                </div>
+                                <h3>Libras nos desfiles</h3>
+                                <p>Trechos da trilha sonora são interpretados e cantados em Libras pelo elenco nas apresentações da Avenida Alberto Braune.</p>
+                            </li>
+                            <li class="recurso-card">
+                                <div class="recurso-card-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>
+                                </div>
+                                <h3>Audiodescrição</h3>
+                                <p>Narração completa do Desfile Natalino para pessoas cegas ou com baixa visão. <a href="#titulo-audio">Ouça ou baixe aqui</a>.</p>
+                            </li>
+                            <li class="recurso-card">
+                                <div class="recurso-card-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 8v8M8 12h8"/></svg>
+                                </div>
+                                <h3>Estrutura de apoio</h3>
+                                <p>Posto médico, banheiros e equipes de apoio no Centro, prontos para orientar e ajudar durante o evento.</p>
+                            </li>
+                        </ul>
+                    </section>
+
+                    <!-- ============ AJUDA ============ -->
+                    <section class="acess-section" aria-labelledby="titulo-ajuda">
+                        <span class="acess-kicker">Fale com a gente</span>
+                        <h2 id="titulo-ajuda">Precisa de um recurso que não está aqui?</h2>
+                        <div class="acess-ajuda">
+                            <p>Durante o evento, procure as <strong>equipes de apoio</strong> espalhadas pelo Centro: elas indicam o Espaço PCD, a Casa Sensorial, o posto médico e os banheiros.</p>
+                            <p>Antes de vir, fale com a <strong>Secretaria Municipal de Turismo</strong> pelo telefone <a href="tel:+552225228051" aria-label="Telefone (22) 2522-8051">(22) 2522-8051</a> ou pelo Instagram <a href="https://www.instagram.com/turismonovafriburgo/" target="_blank" rel="noopener">@turismonovafriburgo</a>.</p>
+                            <p class="acess-ajuda-botoes">
+                                <a class="btn btn-primary" href="tel:+552225228051">Ligar: (22) 2522-8051 →</a>
+                                <a class="btn btn-primary" href="https://umencantodenatal.pmnf.rj.gov.br/programacao/">Confira a programação →</a>
+                            </p>
+                        </div>
+                    </section>
+
+                    <p class="acess-nota">Esta página foi feita para funcionar com leitores de tela e navegação por teclado. Encontrou alguma barreira? Avise a Secretaria Municipal de Turismo pelo <a href="tel:+552225228051">(22) 2522-8051</a> para que possamos melhorar.</p>
+
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+<!-- ====================== FIM DO CONTEÚDO DA PÁGINA ====================== -->
+
+<footer class="site-footer" id="contato">
+    <div class="christmas-trim" aria-hidden="true">
+        <div class="christmas-lights">
+            <svg class="christmas-wire" viewBox="0 0 1200 48" preserveAspectRatio="none" focusable="false"><path d="M0 8Q150 52 300 8Q450 52 600 8Q750 52 900 8Q1050 52 1200 8"></path></svg>
+            <span class="christmas-bulb"></span><span class="christmas-bulb"></span><span class="christmas-bulb"></span><span class="christmas-bulb"></span><span class="christmas-bulb"></span><span class="christmas-bulb"></span><span class="christmas-bulb"></span><span class="christmas-bulb"></span><span class="christmas-bulb"></span><span class="christmas-bulb"></span><span class="christmas-bulb"></span><span class="christmas-bulb"></span><span class="christmas-bulb"></span><span class="christmas-bulb"></span><span class="christmas-bulb"></span><span class="christmas-bulb"></span><span class="christmas-bulb"></span><span class="christmas-bulb"></span><span class="christmas-bulb"></span><span class="christmas-bulb"></span><span class="christmas-bulb"></span><span class="christmas-bulb"></span><span class="christmas-bulb"></span><span class="christmas-bulb"></span>
+        </div>
+    </div>
+
+    <div class="container footer-frame">
+        <section class="footer-identity">
+            <a href="https://umencantodenatal.pmnf.rj.gov.br/" class="footer-logo" aria-label="Página inicial">
+                <img src="https://umencantodenatal.pmnf.rj.gov.br/static/core/img/logo-natal-2026.png" alt="Um Encanto de Natal" class="event-logo footer-brand-logo" width="1509" height="1032" decoding="async">
+            </a>
+            <div class="footer-socials">
+                <a href="https://www.instagram.com/turismonovafriburgo/" aria-label="Instagram" target="_blank" rel="noopener">
+                    <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"></rect><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"></circle><circle cx="17.5" cy="6.5" r="1" fill="currentColor"></circle></svg>
+                </a>
+            </div>
+            <p>© 2026 Um Encanto de Natal. Todos os direitos reservados.</p>
+        </section>
+
+        <section class="footer-info">
+            <h2>Informações</h2>
+            <ul>
+                <li><a href="https://umencantodenatal.pmnf.rj.gov.br/o-evento/">O Evento</a></li>
+                <li><a href="https://umencantodenatal.pmnf.rj.gov.br/programacao/">Programação</a></li>
+                <li><a href="https://umencantodenatal.pmnf.rj.gov.br/#atracoes">Atrações</a></li>
+                <li><a href="https://umencantodenatal.pmnf.rj.gov.br/galeria/">Galeria</a></li>
+                <li><a href="https://umencantodenatal.pmnf.rj.gov.br/acessibilidade/">Acessibilidade</a></li>
+            </ul>
+        </section>
+
+        <section class="footer-realizacao">
+            <h2>Realização</h2>
+            <div class="realizacao-list">
+                <div class="realizacao-item"><img src="https://umencantodenatal.pmnf.rj.gov.br/static/brasao.ico" alt="Prefeitura Municipal de Nova Friburgo"><span>Prefeitura Municipal<br>de Nova Friburgo</span></div>
+                <div class="realizacao-item"><img class="logo-claro" src="https://umencantodenatal.pmnf.rj.gov.br/static/IMG_7438.PNG" alt="Secretaria Municipal de Turismo"><img class="logo-escuro" src="https://umencantodenatal.pmnf.rj.gov.br/static/IMG_7439.PNG" alt="Secretaria Municipal de Turismo"><span>Secretaria Municipal<br>de Turismo</span></div>
+            </div>
+        </section>
+
+        <section class="footer-patrocinadores" id="patrocinadores">
+            <h2>Patrocinadores</h2>
+            <div class="footer-sponsor-list">
+                <a href="https://www.pmnf.rj.gov.br/"><img class="pat-logo-claro" src="https://umencantodenatal.pmnf.rj.gov.br/media/patrocinadores/Logo_pmnf_-_Copia_hCfTM6Z.jpg" alt="Prefeitura Municipal de Nova Friburgo"><img class="pat-logo-escuro" src="https://umencantodenatal.pmnf.rj.gov.br/media/patrocinadores/Logo_pmnf_-_Copia_hCfTM6Z.jpg" alt="Prefeitura Municipal de Nova Friburgo"></a>
+            </div>
+        </section>
+    </div>
+    <div class="footer-credit"><div class="container"><strong>Desenvolvido por Subsecretaria de Tecnologia da Informação</strong></div></div>
+</footer>
+
+<script src="https://umencantodenatal.pmnf.rj.gov.br/static/core/js/main.js?v=20261019-2"></script>
+</body>
+</html>
